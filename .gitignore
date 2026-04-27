@@ -1,0 +1,13 @@
+# Environment variables — contains your real database password, never commit this
+.env
+
+# Raw and cleaned CSV files — too large for git, downloaded/generated locally
+healthcare_dataset.csv
+healthcare_clean.csv
+
+# Python cache files — generated automatically, not part of the source code
+__pycache__/
+*.pyc
+
+# Mac system file — created automatically by macOS, not relevant to the project
+.DS_Store
